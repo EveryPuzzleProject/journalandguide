@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-02-07",
  "publication": "jguide",
- "made": "2026-12-13T19:53:48Z",
+ "made": "2026-12-13T20:44:49Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "clue_headings": [
@@ -20,7 +20,7 @@
    "pages_read": 1,
    "failed": [],
    "folios_from": "none found",
-   "page_scan": "sha256:021f5850c01e78799b0f06eca32323e349bb803b0be21e592099d740e40f82db",
+   "page_scan": "sha256:685adeecacdc13b3a6213d25f7c81542ae4be09ef481f5d18cc2e66b05190184",
    "versions": {
     "image": "image/1",
     "ocr": "ocr/4",
@@ -144,7 +144,7 @@
       "..........."
      ],
      "pitch": 31.5,
-     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed)"
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed)"
     }
    ],
    "lines": 1162,

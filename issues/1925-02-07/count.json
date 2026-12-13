@@ -3,11 +3,11 @@
  "version": "count/2",
  "issue": "1925-02-07",
  "publication": "jguide",
- "made": "2026-12-13T19:54:21Z",
+ "made": "2026-12-13T20:47:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5",
-  "map.json": "sha256:b9e2c8ba5309fb5dc8ef15f367f77827573a58e7338af29f396b811271f20a22"
+  "pages.json": "sha256:17ae685855139edde6b981cf2243934ead23c32ba90d0165098ca19a72dda694",
+  "map.json": "sha256:0acabf105da26a33e48d693dcf9881e8effb5b8a514a330eff1cf7cb9c2078ac"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -25,14 +25,14 @@
    "state": "counted",
    "held": [],
    "doubts": [
-    "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+    "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (89.6%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "The solution will appear in next issue.",
     "page": "",
     "where": "later issue"
    },
-   "notes": "Headed CROSS-WORD PUZZLE (block b7). Horizontal clues in b11 (block also runs on into unrelated column text below), Vertical in b10.",
+   "notes": "Headed CROSS-WORD PUZZLE (block b7), (Copyright, 1924.). Horizontal clues in b11 (the block runs on into unrelated column text below), Vertical in b10.",
    "letter_grid": true
   }
  ],

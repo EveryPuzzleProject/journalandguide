@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-01-31",
- "made": "2026-12-13T19:54:49Z",
+ "made": "2026-12-13T20:47:48Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -18,20 +18,36 @@
     "1925-02-07"
    ],
    "candidates": [],
-   "decision": "none"
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-02-07",
+    "scan": "journal-and-guide-1925-02-07",
+    "leaf": 0,
+    "box": [
+     1984,
+     1755,
+     2328,
+     2103
+    ],
+    "key": "s0-L000-g2",
+    "mismatches": 20,
+    "limit": 15,
+    "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed)"
+   }
   }
  ],
  "counts": {
   "paired": 0,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 1
  },
  "inputs": {
-  "1925-01-31/count.json": "sha256:1c9ab3238ac3ce7c8b3fce34530e2d11e1216d4bae4e1d18ef5e27e64ae51bf6",
-  "1925-02-07/count.json": "sha256:6fde98bff912eb0b4afd6f44e57bfc712c3b6600823c00ad29e483f5d0a00b94",
-  "1925-01-31/pages.json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113",
-  "1925-02-07/pages.json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5",
+  "1925-01-31/count.json": "sha256:3f4ba19c5c204f01c92c8d34a07cb10917d34024f028710eca243cfe346d11a8",
+  "1925-02-07/count.json": "sha256:2a453f1a4ee52dd7e036b159c1ee7369d982c19eaf71ce49bf8833f3369131a4",
+  "1925-01-31/pages.json": "sha256:bea29f1daaea573c5e571036e0c1ac20db15353c8f2aaf76ca89723b2e6c1799",
+  "1925-02-07/pages.json": "sha256:17ae685855139edde6b981cf2243934ead23c32ba90d0165098ca19a72dda694",
   "rules/harvest.json": "sha256:6108552bfb31e115f1d0c5ffb027cf1f07828904a0f63e763eb7f8f9fc992f43",
   "rules/pins.tsv": "none"
  }
