@@ -1,0 +1,93 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "jguide1925-01-31",
+ "publication": "jguide",
+ "issue": "1925-01-31",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 11
+ },
+ "title_printed": "STEPPING STONES",
+ "pages": [
+  {
+   "source": "scan:journal-and-guide-1925-01-31",
+   "scan": "journal-and-guide-1925-01-31",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1277,
+    370,
+    1985,
+    1090
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:59290111e0bb): its quad's bounding box, grid s0-L000-g1 11x11",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:journal-and-guide-1925-01-31",
+   "scan": "journal-and-guide-1925-01-31",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1242,
+    1088,
+    1987,
+    2483
+   ],
+   "area_from": "OCR text blocks b8, b7 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b8",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113",
+  "map_json": "sha256:c2cd18cd7cfec93584edb68a9735b3bd319763c8425e8ed8540265c4bab4543a",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "solution will annear in next issue",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1925-01-31/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:46:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:00Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:54:49Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

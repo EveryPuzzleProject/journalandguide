@@ -1,0 +1,530 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-01-31",
+ "publication": "jguide",
+ "made": "2026-12-13T19:28:55Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "journal-and-guide-1925-01-31",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:d332d8431665b75c7156f68215edcafd47d763842452cf03aacb573b22a31539",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "journal-and-guide-1925-01-31",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3144,
+    4014
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:9e832b1b6a1b56073753800773be4dc62e5f7a41dae7fbd3ade7224d911c12c2"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:ed832ba098a4fcc8d1676da3eda7e7286fd5668206352a9c8e607e24b45974bc"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:59290111e0bba4ba8c062190a1a9d9f718560dfd15c4fb897188f4ec2edd415e"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1277,
+      370,
+      1985,
+      1090
+     ],
+     "quad": [
+      [
+       1281.1,
+       369.6
+      ],
+      [
+       1985.1,
+       372.5
+      ],
+      [
+       1980.9,
+       1088.1
+      ],
+      [
+       1276.8,
+       1090.0
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": false,
+     "cells": [
+      "....#.#....",
+      "...#...#...",
+      "..#.....#..",
+      ".#.......#.",
+      "#.........#",
+      "...##..#...",
+      "#.........#",
+      ".#...#...#.",
+      "..#.....#..",
+      "...#...#...",
+      "....#.#...."
+     ],
+     "pitch": 65.1,
+     "from": "layout"
+    }
+   ],
+   "lines": 1144,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      139,
+      128,
+      527,
+      2399
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AGE TWO",
+     "n": 99
+    },
+    {
+     "id": "b2",
+     "box": [
+      120,
+      2439,
+      499,
+      3846
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      0,
+      1
+     ],
+     "first": "OAKWOOD",
+     "n": 61
+    },
+    {
+     "id": "b3",
+     "box": [
+      481,
+      396,
+      1610,
+      3852
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      24
+     ],
+     "first": "Mr. Willey A. Johnson, of the made to play five hundred with",
+     "n": 375
+    },
+    {
+     "id": "b4",
+     "box": [
+      547,
+      234,
+      1241,
+      347
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "S-O-C-I-E-T-Y",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      1409,
+      140,
+      1989,
+      344
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NORFOLK JOURNAL",
+     "n": 6
+    },
+    {
+     "id": "b6",
+     "box": [
+      1280,
+      336,
+      1395,
+      363
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "except \"k\".",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      1242,
+      1088,
+      1987,
+      2483
+     ],
+     "clue_lines": 14,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      3,
+      4,
+      7,
+      10,
+      14,
+      17,
+      26,
+      27,
+      29,
+      33,
+      37,
+      40,
+      42
+     ],
+     "first": "(Copyright, 1924.)",
+     "n": 108
+    },
+    {
+     "id": "b8",
+     "box": [
+      1259,
+      1106,
+      1611,
+      1577
+     ],
+     "clue_lines": 19,
+     "heading": null,
+     "numbers": [
+      1,
+      5,
+      9,
+      10,
+      13,
+      14,
+      17,
+      18,
+      21,
+      23,
+      24,
+      28,
+      31,
+      32,
+      36,
+      41,
+      42,
+      43
+     ],
+     "first": "ontal.",
+     "n": 26
+    },
+    {
+     "id": "b9",
+     "box": [
+      1446,
+      1447,
+      1502,
+      1475
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "onoun",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1695,
+      2518,
+      2267,
+      2630
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE PROCESS ENGRAVING CO.",
+     "n": 2
+    },
+    {
+     "id": "b11",
+     "box": [
+      1643,
+      2646,
+      2318,
+      2903
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "that",
+     "n": 9
+    },
+    {
+     "id": "b12",
+     "box": [
+      1672,
+      3027,
+      2288,
+      3129
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      571
+     ],
+     "first": "M. J. Madden & Son",
+     "n": 3
+    },
+    {
+     "id": "b13",
+     "box": [
+      1625,
+      3187,
+      2327,
+      3828
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      571
+     ],
+     "first": "HR EDUHRHA",
+     "n": 15
+    },
+    {
+     "id": "b14",
+     "box": [
+      1984,
+      206,
+      2387,
+      2245
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NORFOLK ELKS ELECT",
+     "n": 87
+    },
+    {
+     "id": "b15",
+     "box": [
+      1999,
+      2285,
+      2338,
+      2440
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Muisic Lovers",
+     "n": 7
+    },
+    {
+     "id": "b16",
+     "box": [
+      2362,
+      209,
+      2754,
+      1683
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NORFOLK YOUTHWINS",
+     "n": 60
+    },
+    {
+     "id": "b17",
+     "box": [
+      2360,
+      1644,
+      2711,
+      2001
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      6
+     ],
+     "first": "Geeateot Bar-",
+     "n": 20
+    },
+    {
+     "id": "b18",
+     "box": [
+      2352,
+      2049,
+      2727,
+      2372
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      827
+     ],
+     "first": "BRAXTON&KENNY",
+     "n": 10
+    },
+    {
+     "id": "b19",
+     "box": [
+      2382,
+      2435,
+      2689,
+      3071
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Unobtrusive",
+     "n": 22
+    },
+    {
+     "id": "b20",
+     "box": [
+      2410,
+      3155,
+      3012,
+      3365
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A $50,000 Breach of Promise Case",
+     "n": 8
+    },
+    {
+     "id": "b21",
+     "box": [
+      2354,
+      3433,
+      3028,
+      3858
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Band Instruments",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      2739,
+      149,
+      3053,
+      1407
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SATURDAY, JANUARY 31",
+     "n": 46
+    },
+    {
+     "id": "b23",
+     "box": [
+      2729,
+      1846,
+      3035,
+      3099
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Exquisite Beauty Treatmen",
+     "n": 57
+    },
+    {
+     "id": "b24",
+     "box": [
+      3075,
+      430,
+      3140,
+      463
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ren",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      3063,
+      571,
+      3143,
+      2254
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "mee",
+     "n": 73
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answers-elsewhere",
+     "quote": "solution will annear in next issue",
+     "line": "he solution will annear in next issue.",
+     "box": [
+      1446,
+      1589,
+      1815,
+      1614
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "jguide",
+ "note": "The Norfolk Journal and Guide, two sample pages of its titled crossword, 1925 (blitz formats/issue-folder.md, Rules). One page an issue, the society page (page 2), saved by hand into journalandguide-scans (pages.tsv, xword-ocr's folder format; issue keys journal-and-guide-<date>).",
+ "scans": {
+  "from": "folder",
+  "key": "journal-and-guide-{issue}",
+  "folder": "~/Projects/journalandguide-scans"
+ },
+ "issue_list": "rules/issues.tsv",
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "where": [
+    "later issue"
+   ],
+   "window": 1,
+   "note": "'The solution will appear in next issue': 'Answer to last week's puzzle' on the next Saturday's page (puzzles.tsv answer_seen); 1925-02-14 is not saved"
+  }
+ ],
+ "key_pitch": [
+  20,
+  110
+ ],
+ "pattern_fit": "window",
+ "pattern_fit_note": "one page an issue: every page of the window is fitted",
+ "clue_number_dash": true,
+ "clue_number_dash_note": "the clues print '1-Flapjack': a number and a dash, no full stop, as the Afro-American's bought-in puzzles of 1925",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "clue_headings_note": "the lists are headed Horizontal and Vertical",
+ "map_clue_pages": true,
+ "map_clue_pages_note": "a page whose grid the finder misses is still shown to the map model, which can say 'grid missed'",
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "the paper's crossword"
+  },
+  "diagramless": {
+   "in": true,
+   "why": "counted, held for shape"
+  },
+  "cryptic": {
+   "in": true,
+   "why": "the weekly puzzle, whatever its style"
+  },
+  "variety": {
+   "in": false,
+   "why": "not a crossword"
+  }
+ },
+ "ocr": {
+  "tiles": 2,
+  "why": "the clue lists are small newspaper type on a whole newspaper page, as on the Afro-American's and the New York World's pages, where whole-page OCR missed most clue lines"
+ },
+ "map_note": "A Black weekly newspaper's society page (page 2). The crossword is headed 'CROSS-WORD PUZZLE' with a title in quotes ('STEPPING STONES' 1925-01-31, 'THE FOUR ANGLES' 1925-02-07) and '(Copyright, 1924.)': one grid with its clue lists, and 'The solution will appear in next issue.' 1925-02-07 also prints 'Answer to last week's puzzle', a solved grid: an answer grid, the key of 1925-01-31's puzzle. Other grids on the page are rare: advertisements, tables."
+}
