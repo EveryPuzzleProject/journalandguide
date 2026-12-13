@@ -1,0 +1,396 @@
+{
+ "format": "run-results/1",
+ "publication": "jguide",
+ "made": "2026-12-13T20:17:06Z",
+ "tool": "blitz 0.1.0",
+ "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
+ "batches": [
+  {
+   "batch": "jguide-1925",
+   "puzzles": 2,
+   "missing": [],
+   "began": "2026-12-13",
+   "issues": [
+    {
+     "issue": "1925-01-31",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 291753,
+     "map_seconds": 14.8,
+     "map_dollars": 0.279,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-07",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 291420,
+     "map_seconds": 12.3,
+     "map_dollars": 0.2793,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 2,
+    "printed": 2,
+    "in_scope": 2,
+    "out": 0
+   },
+   "states": {
+    "counted": 1,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 0,
+    "waiting": 0,
+    "held": 1,
+    "out": 0
+   },
+   "shipped_by_grade": {},
+   "held_by_reason": {},
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 0,
+     "seconds": 0.0,
+     "readings": 0,
+     "adjudicator_tokens": 0,
+     "dollars": 0.0,
+     "measured": 0,
+     "hours": 0.0,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
+    },
+    "harvest_map": {
+     "tokens": 583173,
+     "seconds": 27.1,
+     "hours": 0.01,
+     "dollars": 0.56,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 0,
+     "hours": 0.0,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "jguide 1925-01-31 1925-02-07: blitz drive, stages harvest, map, pair, batch",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 2 map the session ran as subagents ($0.56 from their transcripts, counted in their records, not here); wall clock 0.3 min; 0 exception(s); summary jguide-1925-20261213T144700.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "jguide 1925-01-31 1925-02-07: blitz drive, stages harvest, map, pair, batch",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 map the session ran as subagents ($0.28 from their transcripts, counted in their records, not here); wall clock 0.2 min; 0 exception(s); summary jguide-1925-20261213T145427.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/jguide-1925.cost.tsv"
+    },
+    "development": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "dollars": 0,
+     "rows": [],
+     "from": "no development rows"
+    },
+    "tokens": 583173,
+    "hours": 0.01,
+    "owner_messages": 0,
+    "dollars": 0.56,
+    "measured": {
+     "tasks": 2,
+     "measured": 2,
+     "unmeasured_attempts": 0,
+     "floor": false,
+     "says": "dollars measured for all 2 model tasks (from each task's own usage)"
+    },
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": null,
+     "hours": null,
+     "owner_messages": null,
+     "dollars": null
+    }
+   },
+   "boxes": {
+    "puzzles": 0,
+    "values": {
+     "clues": {
+      "tight": 0,
+      "loose": 0,
+      "page": 0
+     },
+     "headers": {
+      "tight": 0,
+      "loose": 0,
+      "page": 0
+     }
+    },
+    "tight": 0,
+    "of": 0,
+    "share": null,
+    "squares": {
+     "grid": {},
+     "solution": {}
+    },
+    "difficulty": {
+     "tight": 0,
+     "loose": 0,
+     "page": 0,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "jguide1925-02-07",
+     "title": "THE FOUR ANGLES",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)",
+     "link": "/review/count/?pub=jguide&issue=1925-02-07&page=s0-L000",
+     "thumb": {
+      "scan": "journal-and-guide-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1635,
+       393,
+       2341,
+       1108
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b5bc2e999527): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "jguide1925-01-31",
+     "issue": "1925-01-31",
+     "title": "STEPPING STONES",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "journal-and-guide-1925-01-31",
+      "leaf": 0,
+      "area": [
+       1277,
+       370,
+       1985,
+       1090
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:59290111e0bb): its quad's bounding box, grid s0-L000-g1 11x11"
+     }
+    },
+    {
+     "pid": "jguide1925-02-07",
+     "issue": "1925-02-07",
+     "title": "THE FOUR ANGLES",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "journal-and-guide-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1635,
+       393,
+       2341,
+       1108
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b5bc2e999527): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+      ],
+      "grid": "s0-L000-g1",
+      "page": "s0-L000",
+      "link": "/review/count/?pub=jguide&issue=1925-02-07&page=s0-L000"
+     }
+    }
+   ],
+   "line": "2 puzzles: 0 shipped, 0 waiting, 1 held",
+   "repeats_out": [],
+   "parts_out": [],
+   "audit": null,
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "no audit drawn",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "no audit drawn",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "0 of 2 = 0%",
+     "threshold": "4 in 5 (80%)",
+     "met": true,
+     "on": "0 shipped + 0 waiting on at most 3 calls, of 2 counted less 0 held for shape"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "not traced",
+     "threshold": "90%",
+     "met": null,
+     "on": "0 tight of 0 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "nothing shipped",
+     "threshold": "$15",
+     "met": null,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "nothing shipped",
+     "threshold": "1 per five",
+     "met": null,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [],
+   "editions": {
+    "published": null,
+    "rows": {},
+    "shipped_in": [],
+    "shipped_in_published": {}
+   }
+  }
+ ],
+ "over_time": [
+  {
+   "batch": "jguide-1925",
+   "began": "2026-12-13",
+   "puzzles": 2,
+   "shipped": 0,
+   "waiting": 0,
+   "held": 1,
+   "tokens": 583173,
+   "dollars": 0.56,
+   "dollars_per_shipped": null,
+   "dollars_floor": false,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
+  }
+ ],
+ "whole": {
+  "puzzles": 2,
+  "states": {
+   "counted": 1,
+   "located": 0,
+   "read": 0,
+   "settled": 0,
+   "shipped": 0,
+   "waiting": 0,
+   "held": 1,
+   "out": 0
+  },
+  "shipped_by_grade": {},
+  "held_by_reason": {},
+  "reopened": [],
+  "accuracy": {
+   "audited_values": 0,
+   "wrong": 0,
+   "puzzles": 0,
+   "says": "no audit yet"
+  },
+  "line": "2 puzzles: 0 shipped, 0 waiting, 1 held",
+  "cost": {
+   "tokens": 583173,
+   "hours": 0.01,
+   "dollars": 0.56,
+   "per_shipped": {
+    "tokens": null,
+    "hours": null,
+    "owner_messages": null,
+    "dollars": null
+   },
+   "measured": {
+    "tasks": 2,
+    "measured": 2,
+    "unmeasured_attempts": 0,
+    "floor": false,
+    "says": "dollars measured for all 2 model tasks (from each task's own usage)"
+   }
+  }
+ }
+}

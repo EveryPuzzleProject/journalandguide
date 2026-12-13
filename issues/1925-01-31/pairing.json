@@ -1,0 +1,38 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-01-31",
+ "made": "2026-12-13T19:54:49Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "jguide1925-01-31",
+   "title": "STEPPING STONES",
+   "size": "11x11",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-01-31",
+    "1925-02-07"
+   ],
+   "candidates": [],
+   "decision": "none"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-01-31/count.json": "sha256:1c9ab3238ac3ce7c8b3fce34530e2d11e1216d4bae4e1d18ef5e27e64ae51bf6",
+  "1925-02-07/count.json": "sha256:6fde98bff912eb0b4afd6f44e57bfc712c3b6600823c00ad29e483f5d0a00b94",
+  "1925-01-31/pages.json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113",
+  "1925-02-07/pages.json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5",
+  "rules/harvest.json": "sha256:6108552bfb31e115f1d0c5ffb027cf1f07828904a0f63e763eb7f8f9fc992f43",
+  "rules/pins.tsv": "none"
+ }
+}

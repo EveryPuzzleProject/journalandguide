@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-01-31",
+ "publication": "jguide",
+ "made": "2026-12-13T19:46:49Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 291753,
+ "seconds": 14.8,
+ "usage": {
+  "input": 8,
+  "output": 1005,
+  "cache_read": 248930,
+  "cache_write": 41810
+ },
+ "dollars": 0.279,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a31208b0173857338.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.3986,
+   "source": "sha256:9e832b1b6a1b56073753800773be4dc62e5f7a41dae7fbd3ade7224d911c12c2"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "STEPPING STONES",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b8",
+      "b7"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "solution will annear in next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "b8 holds the Horizontal clues; b7 holds the Vertical clues but its box also runs down over the 'Membership Drive' article below.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "33 of 134 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.619,
+     "share_valid": 0.963,
+     "says": "26 of the grid's 42 clue numbers start OCR lines in the areas named (62%, at least 40%); 26 of the 27 numbers read are start squares of the grid (96%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on the society page (page 2); no other grids.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

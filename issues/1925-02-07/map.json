@@ -1,0 +1,108 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-07",
+ "publication": "jguide",
+ "made": "2026-12-13T19:54:21Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 291420,
+ "seconds": 12.3,
+ "usage": {
+  "input": 8,
+  "output": 1039,
+  "cache_read": 248625,
+  "cache_write": 41748
+ },
+ "dollars": 0.2793,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab3c533e5a86807d5.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.3986,
+   "source": "sha256:32b9754769f7765a2a11863a4162ffb27281e97d3d3e077b09a6bdab3d8a8ca4"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "THE FOUR ANGLES",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b11",
+      "b10"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "The solution will appear in next issue.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Headed CROSS-WORD PUZZLE (block b7). Horizontal clues in b11 (block also runs on into unrelated column text below), Vertical in b10.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "56 of 210 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.811,
+     "share_valid": 0.896,
+     "says": "43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Answer to last week's puzzle.",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answer to last week's",
+    "title": "STEPPING STONES"
+   },
+   "notes": "Solved grid of the 1925-01-31 puzzle, printed under the clue lists with 'Solution of Puzzle'.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword and the key to last week's puzzle on page 2.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

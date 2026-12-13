@@ -1,0 +1,101 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "jguide1925-02-07",
+ "publication": "jguide",
+ "issue": "1925-02-07",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "THE FOUR ANGLES",
+ "pages": [
+  {
+   "source": "scan:journal-and-guide-1925-02-07",
+   "scan": "journal-and-guide-1925-02-07",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1635,
+    393,
+    2341,
+    1108
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:b5bc2e999527): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:journal-and-guide-1925-02-07",
+   "scan": "journal-and-guide-1925-02-07",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1588,
+    1124,
+    2338,
+    3864
+   ],
+   "area_from": "OCR text blocks b11, b10 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b11",
+    "b10"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5",
+  "map_json": "sha256:b9e2c8ba5309fb5dc8ef15f367f77827573a58e7338af29f396b811271f20a22",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "The solution will appear in next issue.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1925-02-07/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-13T19:46:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:00Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T19:54:21Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:54:27Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}
