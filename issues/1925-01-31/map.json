@@ -2,25 +2,25 @@
  "format": "issue-map/1",
  "issue": "1925-01-31",
  "publication": "jguide",
- "made": "2026-12-13T19:46:49Z",
+ "made": "2026-12-13T20:47:34Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 291753,
- "seconds": 14.8,
+ "tokens": 292817,
+ "seconds": 10.8,
  "usage": {
   "input": 8,
-  "output": 1005,
-  "cache_read": 248930,
-  "cache_write": 41810
+  "output": 932,
+  "cache_read": 249711,
+  "cache_write": 42166
  },
- "dollars": 0.279,
+ "dollars": 0.2794,
  "models": [
   "claude-opus-5-5"
  ],
- "dollars_from": "the subagent transcript (agent-a31208b0173857338.jsonl): every model call's usage, at list prices",
+ "dollars_from": "the subagent transcript (agent-a6fdffa8c81414d81.jsonl): every model call's usage, at list prices",
  "inputs": {
-  "pages.json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113"
+  "pages.json": "sha256:a221e6fb570c90dc02af5e6d2119de731d8beb0d5ef3a7cb6818184917e0f589"
  },
  "shown": {
   "s0-L000": {
@@ -50,7 +50,7 @@
     "page": "",
     "where": "later issue"
    },
-   "notes": "b8 holds the Horizontal clues; b7 holds the Vertical clues but its box also runs down over the 'Membership Drive' article below.",
+   "notes": "b8 holds the Horizontal clues; b7 holds the Vertical clues, but its box also runs down over the 'Membership Drive' article below.",
    "checks": [
     {
      "check": "clues-text",

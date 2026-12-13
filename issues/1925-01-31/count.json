@@ -3,11 +3,11 @@
  "version": "count/2",
  "issue": "1925-01-31",
  "publication": "jguide",
- "made": "2026-12-13T19:46:49Z",
+ "made": "2026-12-13T20:47:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113",
-  "map.json": "sha256:c2cd18cd7cfec93584edb68a9735b3bd319763c8425e8ed8540265c4bab4543a"
+  "pages.json": "sha256:bea29f1daaea573c5e571036e0c1ac20db15353c8f2aaf76ca89723b2e6c1799",
+  "map.json": "sha256:ef919055b0101bf66b69e1998e3bef12ca00b2034d07dd5d1f96eeebe9ec2b3e"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -30,7 +30,7 @@
     "page": "",
     "where": "later issue"
    },
-   "notes": "b8 holds the Horizontal clues; b7 holds the Vertical clues but its box also runs down over the 'Membership Drive' article below.",
+   "notes": "b8 holds the Horizontal clues; b7 holds the Vertical clues, but its box also runs down over the 'Membership Drive' article below.",
    "letter_grid": true
   }
  ],

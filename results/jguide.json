@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "jguide",
- "made": "2026-12-13T20:17:06Z",
+ "made": "2026-12-13T20:47:48Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -16,9 +16,9 @@
      "printed": 1,
      "in_scope": 1,
      "out": 0,
-     "map_tokens": 291753,
-     "map_seconds": 14.8,
-     "map_dollars": 0.279,
+     "map_tokens": 292817,
+     "map_seconds": 10.8,
+     "map_dollars": 0.2794,
      "map_measured": true,
      "mapped": true,
      "map_unmeasured_attempts": 0,
@@ -29,9 +29,9 @@
      "printed": 1,
      "in_scope": 1,
      "out": 0,
-     "map_tokens": 291420,
-     "map_seconds": 12.3,
-     "map_dollars": 0.2793,
+     "map_tokens": 293164,
+     "map_seconds": 12.8,
+     "map_dollars": 0.2857,
      "map_measured": true,
      "mapped": true,
      "map_unmeasured_attempts": 0,
@@ -55,7 +55,9 @@
     "out": 0
    },
    "shipped_by_grade": {},
-   "held_by_reason": {},
+   "held_by_reason": {
+    "pages (solution)": 1
+   },
    "reopened": [],
    "accuracy": {
     "audited_values": 0,
@@ -75,15 +77,15 @@
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
-     "tokens": 583173,
-     "seconds": 27.1,
+     "tokens": 585981,
+     "seconds": 23.6,
      "hours": 0.01,
-     "dollars": 0.56,
+     "dollars": 0.57,
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
-     "tokens": 0,
-     "hours": 0.0,
+     "tokens": 3814014,
+     "hours": 0.06,
      "owner_messages": 0,
      "rows": [
       {
@@ -107,9 +109,42 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 1 map the session ran as subagents ($0.28 from their transcripts, counted in their records, not here); wall clock 0.2 min; 0 exception(s); summary jguide-1925-20261213T145427.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the first map of 1925-02-07, superseded",
+       "tokens": "291000",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0.28",
+       "by": "map agent (Opus 5.5 subagent)",
+       "note": "re-mapped after its key grid was drawn (rules/grids.tsv); the record keeps the second map"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "drawing the 1925-02-07 key grid (one of the two jobs of a drawer subagent; the other is the Courier's 1925-04-11 key)",
+       "tokens": "584014",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0.29",
+       "by": "Claude Code subagent (Opus 5.5)",
+       "note": "corners and size only; black squares from the pixels; half of the subagent's $0.57, measured from its transcript (blitz drive measure)"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the driving session's share: setup, drawing brief, this report",
+       "tokens": "2939000",
+       "hours": "0.04",
+       "owner_messages": "0",
+       "dollars": "0.88",
+       "by": "Claude Code session (Opus 5.5)",
+       "note": "the session drove three papers (56 puzzles); measured to this point at list prices (blitz drive measure, $24.68) and split by puzzle count (2 of 56)"
       }
      ],
-     "dollars": 0.0,
+     "dollars": 1.45,
      "from": "batches/jguide-1925.cost.tsv"
     },
     "development": {
@@ -120,10 +155,10 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 583173,
-    "hours": 0.01,
+    "tokens": 4399995,
+    "hours": 0.07,
     "owner_messages": 0,
-    "dollars": 0.56,
+    "dollars": 2.02,
     "measured": {
      "tasks": 2,
      "measured": 2,
@@ -170,10 +205,29 @@
    },
    "waits": [
     {
+     "pid": "jguide1925-01-31",
+     "title": "STEPPING STONES",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-02-07 journal-and-guide-1925-02-07 leaf 0 box [1984, 1755, 2328, 2103], drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed): 20 squares disagree, at most 15 for a fit)",
+     "link": "/review/puzzle/?p=jguide1925-01-31",
+     "thumb": {
+      "scan": "journal-and-guide-1925-01-31",
+      "leaf": 0,
+      "area": [
+       1277,
+       370,
+       1985,
+       1090
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:59290111e0bb): its quad's bounding box, grid s0-L000-g1 11x11"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
      "pid": "jguide1925-02-07",
      "title": "THE FOUR ANGLES",
      "value": "",
-     "why": "counted, not located: numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)",
+     "why": "counted, not located: numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (89.6%, at least 90%)",
      "link": "/review/count/?pub=jguide&issue=1925-02-07&page=s0-L000",
      "thumb": {
       "scan": "journal-and-guide-1925-02-07",
@@ -198,8 +252,12 @@
      "grade": null,
      "xdid": "",
      "shipped_before": false,
-     "held": [],
-     "held_why": [],
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-02-07 journal-and-guide-1925-02-07 leaf 0 box [1984, 1755, 2328, 2103], drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed): 20 squares disagree, at most 15 for a fit)"
+     ],
      "out": null,
      "waits_on": [],
      "waits": [],
@@ -271,7 +329,7 @@
      },
      "not_located": {
       "doubts": [
-       "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+       "numbers-fit: 43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (89.6%, at least 90%)"
       ],
       "grid": "s0-L000-g1",
       "page": "s0-L000",
@@ -344,8 +402,8 @@
    "shipped": 0,
    "waiting": 0,
    "held": 1,
-   "tokens": 583173,
-   "dollars": 0.56,
+   "tokens": 4399995,
+   "dollars": 2.02,
    "dollars_per_shipped": null,
    "dollars_floor": false,
    "owner_messages": 0,
@@ -365,7 +423,9 @@
    "out": 0
   },
   "shipped_by_grade": {},
-  "held_by_reason": {},
+  "held_by_reason": {
+   "pages (solution)": 1
+  },
   "reopened": [],
   "accuracy": {
    "audited_values": 0,
@@ -375,9 +435,9 @@
   },
   "line": "2 puzzles: 0 shipped, 0 waiting, 1 held",
   "cost": {
-   "tokens": 583173,
+   "tokens": 585981,
    "hours": 0.01,
-   "dollars": 0.56,
+   "dollars": 0.57,
    "per_shipped": {
     "tokens": null,
     "hours": null,

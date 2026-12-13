@@ -50,8 +50,8 @@
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
-  "pages_json": "sha256:500ec084ca2e09c1ec0e9112b784d676690da026890ca2c3d1e4e0c990f9f113",
-  "map_json": "sha256:c2cd18cd7cfec93584edb68a9735b3bd319763c8425e8ed8540265c4bab4543a",
+  "pages_json": "sha256:a221e6fb570c90dc02af5e6d2119de731d8beb0d5ef3a7cb6818184917e0f589",
+  "map_json": "sha256:ef919055b0101bf66b69e1998e3bef12ca00b2034d07dd5d1f96eeebe9ec2b3e",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
   "solution_pointer": {
@@ -60,8 +60,11 @@
    "where": "later issue"
   },
   "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-02-07 journal-and-guide-1925-02-07 leaf 0 box [1984, 1755, 2328, 2103], drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; mottled blacks, tool read only 4 of them, most missed): 20 squares disagree, at most 15 for a fit)"
+  ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "none",
    "pairing_json": "issues/1925-01-31/pairing.json"
   }
@@ -88,6 +91,26 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T20:44:32Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T20:47:34Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:47:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
   }
  ]
 }

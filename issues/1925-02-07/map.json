@@ -2,25 +2,25 @@
  "format": "issue-map/1",
  "issue": "1925-02-07",
  "publication": "jguide",
- "made": "2026-12-13T19:54:21Z",
+ "made": "2026-12-13T20:47:34Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 291420,
- "seconds": 12.3,
+ "tokens": 293164,
+ "seconds": 12.8,
  "usage": {
   "input": 8,
-  "output": 1039,
-  "cache_read": 248625,
-  "cache_write": 41748
+  "output": 1180,
+  "cache_read": 249543,
+  "cache_write": 42433
  },
- "dollars": 0.2793,
+ "dollars": 0.2857,
  "models": [
   "claude-opus-5-5"
  ],
- "dollars_from": "the subagent transcript (agent-ab3c533e5a86807d5.jsonl): every model call's usage, at list prices",
+ "dollars_from": "the subagent transcript (agent-aa772f3b3d45fca0f.jsonl): every model call's usage, at list prices",
  "inputs": {
-  "pages.json": "sha256:5574f0ac65cf12414fd9888aa029a2aeb2d401511f3344d9035276985d8051f5"
+  "pages.json": "sha256:d6cd7969928f7a5685bc3b8c603bff96f88dec5b91d43467dd0d7f79c0dd4eb6"
  },
  "shown": {
   "s0-L000": {
@@ -50,7 +50,7 @@
     "page": "",
     "where": "later issue"
    },
-   "notes": "Headed CROSS-WORD PUZZLE (block b7). Horizontal clues in b11 (block also runs on into unrelated column text below), Vertical in b10.",
+   "notes": "Headed CROSS-WORD PUZZLE (block b7), (Copyright, 1924.). Horizontal clues in b11 (the block runs on into unrelated column text below), Vertical in b10.",
    "checks": [
     {
      "check": "clues-text",
@@ -63,7 +63,7 @@
      "ok": false,
      "share_found": 0.811,
      "share_valid": 0.896,
-     "says": "43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (90%, at least 90%)"
+     "says": "43 of the grid's 53 clue numbers start OCR lines in the areas named (81%, at least 40%); 43 of the 48 numbers read are start squares of the grid (89.6%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -84,7 +84,7 @@
     "quote": "Answer to last week's",
     "title": "STEPPING STONES"
    },
-   "notes": "Solved grid of the 1925-01-31 puzzle, printed under the clue lists with 'Solution of Puzzle'.",
+   "notes": "Solved grid of the 1925-01-31 puzzle, printed under the clue lists with 'Solution of Puzzle'. Title STEPPING STONES is from the publication notes, not printed over the grid.",
    "checks": [],
    "page": "s0-L000"
   }

@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-01-31",
  "publication": "jguide",
- "made": "2026-12-13T19:28:55Z",
+ "made": "2026-12-13T20:44:49Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "clue_headings": [
@@ -20,7 +20,7 @@
    "pages_read": 1,
    "failed": [],
    "folios_from": "none found",
-   "page_scan": "sha256:d332d8431665b75c7156f68215edcafd47d763842452cf03aacb573b22a31539",
+   "page_scan": "sha256:9971cdee9c6e2c58b031c6169888efbe2e3823c1356fe831016bfdbacf96464f",
    "versions": {
     "image": "image/1",
     "ocr": "ocr/4",
